@@ -7,9 +7,10 @@ ia-2
 #ia-2 codename: iAmaNoUtPutTeR
 
 私は出力する者。説明はめんどくさいので全カット。
-`
 
-`
+&lt;br/&gt;
+&lt;br/&gt;
+&lt;br/&gt;
 
 ##この（githubのリポジトリについている）wikiの削除方法
 
