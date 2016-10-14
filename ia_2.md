@@ -23,5 +23,5 @@ ia-2
 ストな正確さだろうし、とはいえ、注文まで何時間もかけていられないのでタイムリミットもある。しかし事前に下調べする場合なら余裕はあるし、そうしたニーズが多ければ、キュ&gt;レーションとして誰でもすぐに見れるようにしておく手もあるので、より（情報の鮮度を含む）正確さが重要になるだろう。
 
 #&lt;input&gt;,&lt;label&gt;, and inline-block
-htmlで<input>を内包する<Label>にinline-blockが付いていると、widthが効かず、<input>の<size>に依存した幅になる、という謎。
-実は<label>はさらに<p>に内包されているのだが、<label>を削除し、<p>の直下に<input>を入れると、問題なくwidthが効く。
+htmlで&lt;input&gt;を内包する&lt;label&gt;にinline-blockが付いていると、widthが効かず、&lt;input&gt;の&lt;size&gt;に依存した幅になる、という謎。
+実はlt;label&gt;はさらに&lt;p&gt;に内包されているのだが、&lt;label&gt;を削除し、&lt;p&gt;の直下に&lt;input&gt;を入れると、問題なくwidthが効く。
