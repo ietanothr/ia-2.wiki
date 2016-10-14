@@ -24,4 +24,4 @@ ia-2
 
 #&lt;input&gt;,&lt;label&gt;, and inline-block
 htmlで&lt;input&gt;を内包する&lt;label&gt;にinline-blockが付いていると、widthが効かず、&lt;input&gt;の&lt;size&gt;に依存した幅になる、という謎。
-実はlt;label&gt;はさらに&lt;p&gt;に内包されているのだが、&lt;label&gt;を削除し、&lt;p&gt;の直下に&lt;input&gt;を入れると、問題なくwidthが効く。
+実は&lt;label&gt;はさらに&lt;p&gt;に内包されているのだが、&lt;label&gt;を削除し、&lt;p&gt;の直下に&lt;input&gt;を入れると、問題なくwidthが効く。
