@@ -33,7 +33,7 @@ htmlで&lt;input&gt;を内包する&lt;label&gt;にinline-blockが付いてい�
 
 まず、メディアアートの定義をよく知らない、いや、全く知らない。私におけるそれとは、具体的にはある一つのOpenFrameworksによる作品を見たことがあるだけで、あとはTVで見た気がする記憶と、インスパイアされた想像である。
 
-##sign'O'TheTimes
+##The Artist::Sign 'O' The Times
  
 昔から思っていたことの１つですっかり忘れていた重要なことに、
 sign of the timesを自分で書く、というものがあった。
@@ -74,7 +74,7 @@ sign'O'TheTimesというオブジェクトに対して外部環境を与える�
 CG象形文字で表現する技法でありながら、
 設計されたクラスに基づくというものである。
 
-##メディアアート::sign'O'TheTimes
+##ietAnothr::sIgNOtHeTiMeS
 そこでは、クラス設計も表現であるし、
 インスタンス変数である詩・歌詞も表現であり、
 CG象形文字もインスタンス変数であったり、
