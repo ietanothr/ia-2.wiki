@@ -2,12 +2,12 @@
 
     xdebug.remote_enable=on
     xdebug.remote_handler=dbgp
-     xdebug.remote_mode=req  
-     xdebug.remote_host=localhost  
-     xdebug.remote_port=9000  
-     xdebug.idekey=netbeans-xdebug  
-     xdebug.profiler_enable=1  
-     xdebug.profiler_output_dir="/Applications/MAMP/tmp"`
+    xdebug.remote_mode=req  
+    xdebug.remote_host=localhost  
+    xdebug.remote_port=9000  
+    xdebug.idekey=netbeans-xdebug  
+    xdebug.profiler_enable=1  
+    xdebug.profiler_output_dir="/Applications/MAMP/tmp"
 
 なぜかタイトルに-（ハイフン）が使えない。デフォルトはHomeだが、そこをプロジェクト名にしたいというのが、そんなに罪なのだろうか？
 
