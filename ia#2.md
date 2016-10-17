@@ -20,7 +20,7 @@ netbeans上で既存のwordpressのファイル一式があるフォルダ（デ
 * mamp/bin/php/php7.0.8/conf/php.iniにxdebug用のコードを追加する。  
 
     xdebug.remote_enable=on  
-  
+
 または、  
   
     xdebug.remote_enable=on
