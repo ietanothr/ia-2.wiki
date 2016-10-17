@@ -19,9 +19,8 @@ netbeans上で既存のwordpressのファイル一式があるフォルダ（デ
 * PHPのバージョンはヒントにのみ使用されます、という意味不明な、だが7.0に設定。  
 * mamp/bin/php/php7.0.8/conf/php.iniにxdebug用のコードを追加する。  
 
-    `xdebug.remote_enable=on`
-
     xdebug.remote_enable=on
+
 または、  
   
     xdebug.remote_enable=on
