@@ -22,7 +22,6 @@ netbeans上で既存のwordpressのファイル一式があるフォルダ（デ
   
     xdebug.remote_enable=on
 
-    または、
   
     xdebug.remote_enable=on
     xdebug.remote_handler=dbgp
