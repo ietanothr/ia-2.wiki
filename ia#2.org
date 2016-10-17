@@ -1,9 +1,8 @@
-<style>
-h1,h2,h3,h4,h5,h6{
-padding-top:50px;
-margin-top:100px;
-}
-</style>
+#org-mode
+
+1. 1. hate
+1. 1. sate
+
 なぜかタイトルに-（ハイフン）が使えない。デフォルトはHomeだが、そこをプロジェクト名にしたいというのが、そんなに罪なのだろうか？
 ia-2
 ia-2
