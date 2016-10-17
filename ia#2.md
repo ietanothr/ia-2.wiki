@@ -1,8 +1,8 @@
 #早くも限界か
 
-`xdebug.remote_enable=on  
-xdebug.remote_handler=dbgp  
-xdebug.remote_mode=req  
+`xdebug.remote_enable=on
+    xdebug.remote_handler=dbgp
+    xdebug.remote_mode=req  
 xdebug.remote_host=localhost  
 xdebug.remote_port=9000  
 xdebug.idekey=netbeans-xdebug  
