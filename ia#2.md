@@ -22,9 +22,18 @@ ia-2
 ##xdebugを使う&loalhost:8888
 netbeans上で既存のwordpressのファイル一式があるフォルダ（ディレクトリ）を指定すると、プロジェクトを作ってくれて便利だが、設定で
 
-`プロジェクトURLを正しく指定する。デフォルトならlocalhost:888`
-
-
+*`プロジェクトURLを正しく指定する。デフォルトならlocalhost:888。これはプロジェクトのプロパティの実行構成にある。`
+*`PHPのバージョンはヒントにのみ使用されます、という意味不明な、だが7.0に設定。`
+*`mamp/bin/php/php7.0.8/conf/php.iniにxdebug用のコードを追加する。`
+`xdebug.remote_enable=on`
+`xdebug.remote_enable=on
+ xdebug.remote_handler=dbgp
+ xdebug.remote_mode=req
+ xdebug.remote_host=localhost
+ xdebug.remote_port=9000
+ xdebug.idekey=netbeans-xdebug
+ xdebug.profiler_enable=1
+ xdebug.profiler_output_dir="/Applications/MAMP/tmp"`
 
 #この（githubのリポジトリについている）wikiの削除方法
 
