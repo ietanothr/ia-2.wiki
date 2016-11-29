@@ -2,5 +2,5 @@
 
 [see](https://help.github.com/articles/what-is-github-pages/)
 
-PageはReactで知った。
-Reactは[Coursera](https://www.coursera.org/learn/neural-networks)をWebインスペクタで見て。
+Pageは[React](https://facebook.github.io/react/)で知った。
+Reactは[Coursera](https://www.coursera.org/learn/neural-networks)をWebインスペクタでdata-reactid属性を見て。
